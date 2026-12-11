@@ -3,11 +3,11 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=26&pause=1200&color=1F6FEB&center=true&vCenter=true&width=820&height=60&lines=Hi%2C+I%27m+Mohamed+Ghonim;Penetration+Testing+%26+Ethical+Hacking;Electronics+%26+Communications+Engineer+2021-2026;From+zero+to+exploitation+%7C+Silent+Exploit" alt="Mohamed Ghonim: Penetration Testing, Ethical Hacking, Silent Exploit" />
+  <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&weight=700&size=26&pause=1200&color=1F6FEB&center=true&vCenter=true&width=820&height=60&lines=Welcome+to+my+profile+%F0%9F%91%8B;Penetration+Testing+%26+Ethical+Hacking;Electronics+%26+Communications+Engineer+2021-2026;From+zero+to+exploitation+%7C+Silent+Exploit" alt="Mohamed Ghonim: Penetration Testing, Ethical Hacking, Silent Exploit" />
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=MohamedGhonim-alt&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=MHDPenSec&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
   <a href="https://www.linkedin.com/in/mohamed-g7onim/"><img src="https://img.shields.io/badge/LinkedIn-Mohamed_Ghonim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.youtube.com/@SilentExploitSec"><img src="https://img.shields.io/badge/YouTube-Silent_Exploit-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
 </div>
@@ -61,20 +61,20 @@ Arabic cybersecurity channel, launched **Nov 30, 2026**. Cybersecurity from abso
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohamedGhonim-alt&theme=tokyonight" alt="GitHub profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MHDPenSec&theme=tokyonight" alt="GitHub profile details" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MohamedGhonim-alt&theme=tokyonight" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MohamedGhonim-alt&theme=tokyonight" alt="Top languages by repo" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=MHDPenSec&theme=tokyonight" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MHDPenSec&theme=tokyonight" alt="Top languages by repo" />
 </div>
 
 ## 📂 Projects
 
-- **[Burpsuite-Setup-Guide](https://github.com/MohamedGhonim-alt/Burpsuite-Setup-Guide)** — a complete guide to set up and configure Burp Suite Professional with Java 21 on Kali Linux.
-- **[Pentesting-Network-Fundamentals](https://github.com/MohamedGhonim-alt/Pentesting-Network-Fundamentals)** — networking fundamentals, protocols and security concepts for penetration testing.
-- **[Python-Security-Tools](https://github.com/MohamedGhonim-alt/Python-Security-Tools)** — a Python-based port scanner for network reconnaissance.
-- **[Path-Traversal-PortSwigger-Writeups](https://github.com/MohamedGhonim-alt/Path-Traversal-PortSwigger-Writeups)** — writeups for the PortSwigger path traversal labs.
+- **[Burpsuite-Setup-Guide](https://github.com/MHDPenSec/Burpsuite-Setup-Guide)** — a complete guide to set up and configure Burp Suite Professional with Java 21 on Kali Linux.
+- **[Pentesting-Network-Fundamentals](https://github.com/MHDPenSec/Pentesting-Network-Fundamentals)** — networking fundamentals, protocols and security concepts for penetration testing.
+- **[Python-Security-Tools](https://github.com/MHDPenSec/Python-Security-Tools)** — a Python-based port scanner for network reconnaissance.
+- **[Path-Traversal-PortSwigger-Writeups](https://github.com/MHDPenSec/Path-Traversal-PortSwigger-Writeups)** — writeups for the PortSwigger path traversal labs.
 
 ## 🤝 Connect
 
